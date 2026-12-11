@@ -42,6 +42,7 @@ Skills de IA, kits e templates que a [Movimento.ai](https://www.movimento.ai) us
 | [fhir-health-data-skill](https://github.com/emconsulting-ai/fhir-health-data-skill) | Projetos de dados de saúde com HL7 FHIR e RNDS |
 | [solar-pv-proposal-skill](https://github.com/emconsulting-ai/solar-pv-proposal-skill) | Proposta de usina solar própria vs energia por assinatura |
 | [substation-maintenance-plan-skill](https://github.com/emconsulting-ai/substation-maintenance-plan-skill) | Checklists e procedimentos de manutenção de subestações e UFVs |
+| [substation-maintenance-plan-skill / om-skills](https://github.com/emconsulting-ai/substation-maintenance-plan-skill/tree/main/om-skills) | 31 skills de O&M: fichas, planos por equipamento e plano mestre (conteúdo ilustrativo) |
 
 ## Conteúdo e treinamento
 
